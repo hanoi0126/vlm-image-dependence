@@ -1,0 +1,7 @@
+intervention,stage,n,estimate_pp,low95_pp,high95_pp
+knockout,before,85,20.0,10.588235,29.411765
+lower_count,before,79,63.3,53.2,73.4
+higher_count,before,79,43.0,31.6,54.4
+knockout,after,85,0.0,0.0,0.0
+lower_count,after,79,0.0,0.0,0.0
+higher_count,after,79,0.0,0.0,0.0

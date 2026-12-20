@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper if you use this code."
+type: software
+title: "What Keeps Vision-Language Models Looking at the Image?"
+authors:
+  - family-names: Osaka
+    given-names: Hiroto
+  - family-names: Taniguchi
+    given-names: Shohei
+  - family-names: Minegishi
+    given-names: Gouki
+  - family-names: Yamashita
+    given-names: Kai
+  - family-names: Suzuki
+    given-names: Masahiro
+  - family-names: Matsuo
+    given-names: Yutaka
+repository-code: "https://github.com/hanoi0126/vlm-image-dependence"
+license: MIT
+preferred-citation:
+  type: generic
+  status: preprint
+  title: "What Keeps Vision-Language Models Looking at the Image?"
+  year: 2026
+  doi: "10.48550/arXiv.2607.12815"
+  url: "https://arxiv.org/abs/2607.12815"
+  authors:
+    - family-names: Osaka
+      given-names: Hiroto
+    - family-names: Taniguchi
+      given-names: Shohei
+    - family-names: Minegishi
+      given-names: Gouki
+    - family-names: Yamashita
+      given-names: Kai
+    - family-names: Suzuki
+      given-names: Masahiro
+    - family-names: Matsuo
+      given-names: Yutaka

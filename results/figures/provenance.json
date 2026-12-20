@@ -1,0 +1,23 @@
+{
+  "model": "Qwen2.5-VL-32B-Instruct",
+  "input_sha256": {
+    "synthetic_direct": "a4ce998fe0d4b0cc59c68eecd859f2d8d5fc717835d61f526b2bfefc3e17d0d5",
+    "sample_metrics": "f5224cb77ffbf39e8c05a17f375003c98b829a09e6c7b4ecda4a1fbdf5764d8d",
+    "tallyqa_direct": "a3d9db8c26452f2a91fbacda1b9c0dfa15a51b26cb538405c02554d928ce85bb",
+    "tallyqa_grid": "a9849618a94489127b0b5b208e2d037bee6bceb42ee9f189882026506c35992a",
+    "tallyqa_axis": "dc98925831ec502489cc21e0218fda93e2e5af2501aa674ca507faa0e2a4065a",
+    "single_turn": "6d67157834a64d33fb3ab748ce8615b76da4099a0d9977fb452e1cff93b43c63",
+    "follow_up": "ea5db9f1679cd185b75da800393cb8eec3a0f296ce0a0bd0ee9d84b7a0f3d577",
+    "gqa": "88bdc01c82de88247e0e27f7f8ef9dc3d1a86d80ecc9526a33258161969cf3d9",
+    "histories": "04f43190dd3d9045b9b40adfebd7af18a250903fe2ee4050849cef86bccc8b2b",
+    "cutoffs": "86d3f9bb685ca7780d2d26811352eed03f64bd6cfb3c390a7d2a90de0e996bf3",
+    "outcomes": "f5469fc447b8c22c02f1c2a14a1b1ff932c1c8be437bfd6b91e0dc96e632b2ab",
+    "swaps": "b50c50f8a5be8dda0e6c5147b4cecf870db5b77981e786773bda88c4a5c85cd1"
+  },
+  "output_sha256": {
+    "figure_3.csv": "bfa00d08d2cdd99947723b409ba5fcd0de1d9d92102e51e0c7b9a44646bf181b",
+    "figure_4.csv": "8d093148836c4ae57bde5ef85af3b631d4f3025a76f862cf16dc20d540ea2bcc",
+    "figure_5.csv": "a88fe18d47d7f917d6df16e0f549c1e30849beff91ee4368780d101cb66f206a",
+    "figure_6.csv": "b9b1043f28b0ae510e6c3431d72cf753a1abf84ead97d50f2f5af552724122d2"
+  }
+}

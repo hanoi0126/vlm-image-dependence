@@ -1,0 +1,25 @@
+{
+  "title": "What Keeps Vision-Language Models Looking at the Image?",
+  "paper": "https://arxiv.org/abs/2607.12815",
+  "table": 1,
+  "model": "Qwen/Qwen2.5-VL-32B-Instruct",
+  "task": "Synthetic follow-up counting",
+  "images": 100,
+  "outcomes_per_image": 8,
+  "prefix_tokens": 64,
+  "csv_sha256": "428e28e9e93bc2d0a1f6a9cf1ffd104209441138fd8b71650f8f89436e92b246",
+  "source_shards": [
+    {
+      "sha256": "94ea5bf30c1d4cb03c3ed92eaebacf877ec1484b81bc19df2be747a3e88f0113",
+      "images": 50
+    },
+    {
+      "sha256": "9644dcf0a431d0d40d8ff48434ffaf688e3efb54502b8daf3d5b553509a3406c",
+      "images": 22
+    },
+    {
+      "sha256": "4700fa8add645b115d0f1da67cc9945d2184953f80a7bd8e312ea79f6530a9f1",
+      "images": 28
+    }
+  ]
+}

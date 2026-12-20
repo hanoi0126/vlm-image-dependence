@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local review material and regenerable files
+/.review/
+/outputs/
+/data/
+/checkpoints/
+*.safetensors
+*.pt
+*.pth
+/AGENTS.md
+/CLAUDE.md
